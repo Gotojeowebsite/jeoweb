@@ -1720,8 +1720,8 @@
       "name": "Dogeminer2",
       "type": "webgl",
       "first_queued_at": 1780855659,
-      "last_attempt_at": 1794153469,
-      "attempts": 22,
+      "last_attempt_at": 1796579430,
+      "attempts": 23,
       "reason": "16 candidates all failed",
       "candidates_tried": [
         {
@@ -1755,13 +1755,13 @@
           "shape_check": null
         },
         {
-          "url": "https://www.crazygames.com/game/dogeminer-2-back-2-the-moon-tm",
-          "source": "duckduckgo",
+          "url": "https://www.crazygames.com/game/1v1-lol",
+          "source": "bing",
           "score": 94,
           "match_type": "exact",
-          "name_similarity": 0.087,
+          "name_similarity": 0.046,
           "outcome": "verify_failed",
-          "asset_count": 289,
+          "asset_count": 259,
           "shape_check": null
         },
         {
@@ -1775,54 +1775,13 @@
           "shape_check": null
         },
         {
-          "url": "https://dogeminer7777.itch.io/farkle-scoring-app",
-          "source": "itch",
-          "score": 89,
+          "url": "https://www.snokido.com/game/1v1lol",
+          "source": "bing",
+          "score": 84,
           "match_type": "exact",
-          "name_similarity": 0.078,
+          "name_similarity": 0.053,
           "outcome": "verify_failed",
-          "asset_count": 8,
-          "shape_check": null
-        },
-        {
-          "url": "https://dogminer.itch.io/housemare-3-tip-please",
-          "source": "itch",
-          "score": 89,
-          "match_type": "exact",
-          "name_similarity": 0.062,
-          "outcome": "verify_failed",
-          "asset_count": 12,
-          "shape_check": null
-        },
-        {
-          "url": "https://dogminer.itch.io/housemare-2-the-nyght",
-          "source": "itch",
-          "score": 89,
-          "match_type": "exact",
-          "name_similarity": 0.073,
-          "outcome": "verify_failed",
-          "asset_count": 35,
-          "shape_check": null
-        },
-        {
-          "url": "https://dogminer.itch.io/housemare-the-housekeepers-tale",
-          "source": "itch",
-          "score": 89,
-          "match_type": "exact",
-          "name_similarity": 0.052,
-          "outcome": "verify_failed",
-          "asset_count": 10,
-          "shape_check": null
-        },
-        {
-          "url": "https://realben9.github.io/dm2sc/",
-          "source": "duckduckgo",
-          "score": 86,
-          "match_type": "exact",
-          "name_similarity": 0.061,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=1% below 10% floor",
-          "asset_count": 16,
+          "asset_count": 61,
           "shape_check": null
         },
         {
@@ -1832,7 +1791,48 @@
           "match_type": "exact",
           "name_similarity": 0.171,
           "outcome": "verify_failed",
-          "asset_count": 107,
+          "asset_count": 128,
+          "shape_check": null
+        },
+        {
+          "url": "https://1v1lol.vercel.app/",
+          "source": "bing",
+          "score": 66,
+          "match_type": "exact",
+          "name_similarity": 0.041,
+          "outcome": "verify_failed",
+          "asset_count": 47,
+          "shape_check": null
+        },
+        {
+          "url": "https://1v1-loll.vercel.app/",
+          "source": "bing",
+          "score": 65,
+          "match_type": "exact",
+          "name_similarity": 0,
+          "outcome": "verify_failed",
+          "asset_count": 39,
+          "shape_check": null
+        },
+        {
+          "url": "https://totallymaths.com/games/dogeminer2",
+          "source": "duckduckgo",
+          "score": 32,
+          "match_type": "exact",
+          "name_similarity": 0.164,
+          "outcome": "fingerprint_mismatch",
+          "error": "asset overlap=0% below 10% floor",
+          "asset_count": 19,
+          "shape_check": null
+        },
+        {
+          "url": "https://machita66.com/game/dogeminer2.html",
+          "source": "duckduckgo",
+          "score": 31,
+          "match_type": "exact",
+          "name_similarity": 0.08,
+          "outcome": "verify_failed",
+          "asset_count": 177,
           "shape_check": null
         },
         {
@@ -1846,33 +1846,33 @@
           "shape_check": null
         },
         {
-          "url": "https://pizzaedition.com/g/dogeminer2",
-          "source": "duckduckgo",
-          "score": 23,
-          "match_type": "exact",
-          "name_similarity": 0.083,
-          "outcome": "verify_failed",
-          "asset_count": 95,
-          "shape_check": null
-        },
-        {
-          "url": "https://test.dogeminer2.com/",
+          "url": "https://dogeminer2.com/",
           "source": "duckduckgo",
           "score": 23,
           "match_type": "exact",
           "name_similarity": 0.082,
           "outcome": "verify_failed",
-          "asset_count": 18,
+          "asset_count": 24,
           "shape_check": null
         },
         {
-          "url": "https://minix.games/play/doge-miner-2",
+          "url": "https://www.zgames.io/game/play-dogeminer-2-online",
           "source": "duckduckgo",
           "score": 19,
           "match_type": "exact",
-          "name_similarity": 0.075,
+          "name_similarity": 0.067,
           "outcome": "verify_failed",
-          "asset_count": 82,
+          "asset_count": 52,
+          "shape_check": null
+        },
+        {
+          "url": "https://hapagames.com/game/doge-miner-2/",
+          "source": "duckduckgo",
+          "score": 19,
+          "match_type": "exact",
+          "name_similarity": 0.078,
+          "outcome": "verify_failed",
+          "asset_count": 55,
           "shape_check": null
         },
         {
@@ -1886,75 +1886,75 @@
           "shape_check": null
         },
         {
-          "url": "https://TurtleHacksz.github.io/DogeMiner2-Hacks-2026/",
-          "source": "github-repos",
-          "score": 101,
+          "url": "https://p0xx.github.io/p0xx.github.io/g/games/dogeminer2.html",
+          "source": "github-code",
+          "score": 109,
           "match_type": "fuzzy",
-          "name_similarity": 0.268,
+          "name_similarity": 0.234,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://dogeminer2.github.io/gamesgames.github.io/",
-          "source": "github-repos",
+          "url": "https://77689.github.io/Night/static/games/Dogeminer2.html",
+          "source": "github-code",
+          "score": 109,
+          "match_type": "fuzzy",
+          "name_similarity": 0.298,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://mynamescrax.github.io/aetheris/public/assets/games/dogeminer2.html",
+          "source": "github-code",
+          "score": 109,
+          "match_type": "fuzzy",
+          "name_similarity": 0.261,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://calcsolver.github.io/OctoArcade/Games/Dogeminer2.html",
+          "source": "github-code",
+          "score": 109,
+          "match_type": "fuzzy",
+          "name_similarity": 0.258,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://packjackisback.github.io/games/dogeminer2.html",
+          "source": "github-code",
+          "score": 109,
+          "match_type": "fuzzy",
+          "name_similarity": 0.261,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://goattech-42.github.io/nebula-cdn/games/dogeminer2.html",
+          "source": "github-code",
+          "score": 108,
+          "match_type": "fuzzy",
+          "name_similarity": 0.205,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://mvunblocked.github.io/MVUnblocked.github.io/Games/DogeMiner2.html",
+          "source": "github-code",
+          "score": 108,
+          "match_type": "fuzzy",
+          "name_similarity": 0.202,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://mnblocker.github.io/Astro/Dogeminer2.html",
+          "source": "github-code",
           "score": 101,
           "match_type": "fuzzy",
           "name_similarity": 0.279,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://www.crazygames.com/game/dogeminer-2-back-2-the-moon-tm",
-          "source": "bing",
-          "score": 94,
+          "url": "https://outred.github.io/v4/g/assets/Dogeminer2/index.html",
+          "source": "github-code",
+          "score": 101,
           "match_type": "fuzzy",
-          "name_similarity": 0.087,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://realben9.github.io/dm2sc/",
-          "source": "bing",
-          "score": 86,
-          "match_type": "fuzzy",
-          "name_similarity": 0.061,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://vimm.net/",
-          "source": "bing",
-          "score": 81,
-          "match_type": "fuzzy",
-          "name_similarity": 0.046,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://vimm.net/vault/",
-          "source": "bing",
-          "score": 81,
-          "match_type": "fuzzy",
-          "name_similarity": 0.038,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://vimm.net/vault/?p=search",
-          "source": "bing",
-          "score": 81,
-          "match_type": "fuzzy",
-          "name_similarity": 0.043,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://vimm.net/emulate",
-          "source": "bing",
-          "score": 81,
-          "match_type": "fuzzy",
-          "name_similarity": 0.062,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://vimm.net/news",
-          "source": "bing",
-          "score": 81,
-          "match_type": "fuzzy",
-          "name_similarity": 0.075,
+          "name_similarity": 0.08,
           "outcome": "below_fuzzy_threshold"
         }
       ],
@@ -11333,9 +11333,9 @@
       "name": "Bad Ice Cream 2",
       "type": "flash",
       "first_queued_at": 1781444466,
-      "last_attempt_at": 1794762195,
-      "attempts": 19,
-      "reason": "14 candidates all failed",
+      "last_attempt_at": 1796580562,
+      "attempts": 20,
+      "reason": "17 candidates all failed",
       "candidates_tried": [
         {
           "url": "https://www.y8.com/games/bad_ice_cream_2",
@@ -11344,7 +11344,7 @@
           "match_type": "exact",
           "name_similarity": 0.55,
           "outcome": "verify_failed",
-          "asset_count": 105,
+          "asset_count": 106,
           "shape_check": null
         },
         {
@@ -11364,7 +11364,7 @@
           "match_type": "exact",
           "name_similarity": 0.536,
           "outcome": "verify_failed",
-          "asset_count": 220,
+          "asset_count": 223,
           "shape_check": null
         },
         {
@@ -11378,13 +11378,55 @@
           "shape_check": null
         },
         {
+          "url": "https://www.friv.com/z/games/badicecream2/game.html",
+          "source": "bing",
+          "score": 97,
+          "match_type": "exact",
+          "name_similarity": 0.346,
+          "outcome": "fingerprint_mismatch",
+          "error": "asset overlap=0% below 10% floor",
+          "asset_count": 14,
+          "shape_check": null
+        },
+        {
+          "url": "https://gowtham2404.github.io/ice.cream.shop/ice.html",
+          "source": "github-code",
+          "score": 94,
+          "match_type": "exact",
+          "name_similarity": 0.309,
+          "outcome": "fingerprint_mismatch",
+          "error": "asset overlap=0% below 10% floor",
+          "asset_count": 26,
+          "shape_check": null
+        },
+        {
           "url": "https://www.crazygames.com/c/adventure",
           "source": "portal-template",
           "score": 93,
           "match_type": "exact",
           "name_similarity": 0.505,
           "outcome": "verify_failed",
-          "asset_count": 195,
+          "asset_count": 189,
+          "shape_check": null
+        },
+        {
+          "url": "https://poki.com/en/g/bad-ice-cream",
+          "source": "bing",
+          "score": 91,
+          "match_type": "exact",
+          "name_similarity": 0.344,
+          "outcome": "verify_failed",
+          "asset_count": 218,
+          "shape_check": null
+        },
+        {
+          "url": "https://sandy8752.github.io/WebsiteDesign/ice.html",
+          "source": "github-code",
+          "score": 90,
+          "match_type": "exact",
+          "name_similarity": 0.173,
+          "outcome": "scrape_failed",
+          "asset_count": 1,
           "shape_check": null
         },
         {
@@ -11398,79 +11440,53 @@
           "shape_check": null
         },
         {
-          "url": "https://www.merriam-webster.com/dictionary/bad",
-          "source": "bing",
-          "score": 15,
+          "url": "https://sherlin03.github.io/sm-market/ice.html",
+          "source": "github-code",
+          "score": 89,
           "match_type": "exact",
-          "name_similarity": 0.191,
+          "name_similarity": 0.146,
+          "outcome": "scrape_failed",
+          "asset_count": 1,
+          "shape_check": null
+        },
+        {
+          "url": "https://fenixxsm.github.io/Juegos-free/ice.html",
+          "source": "github-code",
+          "score": 89,
+          "match_type": "exact",
+          "name_similarity": 0.158,
           "outcome": "verify_failed",
-          "asset_count": 233,
+          "asset_count": 37,
           "shape_check": null
         },
         {
-          "url": "https://genius.com/Michael-jackson-bad-lyrics",
-          "source": "bing",
-          "score": 14,
+          "url": "https://dev-logesh.github.io/restaurant-website/ice.html",
+          "source": "github-code",
+          "score": 89,
           "match_type": "exact",
-          "name_similarity": 0.16,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 6,
+          "name_similarity": 0.13,
+          "outcome": "scrape_failed",
+          "asset_count": 1,
           "shape_check": null
         },
         {
-          "url": "https://music.youtube.com/watch?v=-DlMoJ2V6uk",
-          "source": "bing",
-          "score": -996,
+          "url": "https://pallavi-shtgr.github.io/food-order/ice.html",
+          "source": "github-code",
+          "score": 89,
           "match_type": "exact",
-          "name_similarity": 0.241,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 126,
+          "name_similarity": 0.139,
+          "outcome": "scrape_failed",
+          "asset_count": 1,
           "shape_check": null
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Bad",
-          "source": "bing",
-          "score": -996,
+          "url": "https://arnavanand6.github.io/ARNAVANAND6/2.html",
+          "source": "github-code",
+          "score": 88,
           "match_type": "exact",
-          "name_similarity": 0.253,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 16,
-          "shape_check": null
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Bad_(album)",
-          "source": "bing",
-          "score": -997,
-          "match_type": "exact",
-          "name_similarity": 0.205,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 22,
-          "shape_check": null
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=dsUXAEzaC3Q",
-          "source": "bing",
-          "score": -998,
-          "match_type": "exact",
-          "name_similarity": 0.138,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 157,
-          "shape_check": null
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=BtuWAoteRqg",
-          "source": "bing",
-          "score": -998,
-          "match_type": "exact",
-          "name_similarity": 0.157,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 148,
+          "name_similarity": 0.18,
+          "outcome": "scrape_failed",
+          "asset_count": 1,
           "shape_check": null
         },
         {
@@ -11484,59 +11500,77 @@
           "shape_check": null
         },
         {
-          "url": "https://www.merriam-webster.com/dictionary/bad",
+          "url": "https://www.y8.com/games/bad_ice_cream_2",
           "source": "bing",
-          "score": 15,
+          "score": 111,
           "match_type": "fuzzy",
-          "name_similarity": 0.191,
+          "name_similarity": 0.443,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://genius.com/Michael-jackson-bad-lyrics",
+          "url": "https://poki.com/en/g/bad-ice-cream-2",
           "source": "bing",
-          "score": 14,
+          "score": 102,
           "match_type": "fuzzy",
-          "name_similarity": 0.16,
+          "name_similarity": 0.413,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://music.youtube.com/watch?v=-DlMoJ2V6uk",
+          "url": "https://www.friv.com/z/games/badicecream2/game.html",
           "source": "bing",
-          "score": -996,
+          "score": 97,
           "match_type": "fuzzy",
-          "name_similarity": 0.241,
+          "name_similarity": 0.346,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Bad",
+          "url": "https://poki.com/en/g/bad-ice-cream",
           "source": "bing",
-          "score": -996,
+          "score": 91,
           "match_type": "fuzzy",
-          "name_similarity": 0.253,
+          "name_similarity": 0.344,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Bad_(album)",
+          "url": "https://www.newgrounds.com/portal/view/613363",
           "source": "bing",
-          "score": -997,
+          "score": 81,
           "match_type": "fuzzy",
-          "name_similarity": 0.205,
+          "name_similarity": 0.6,
+          "outcome": "verify_failed",
+          "asset_count": 52,
+          "shape_check": null
+        },
+        {
+          "url": "https://badicecream.org/game/bad-ice-cream-2/",
+          "source": "bing",
+          "score": 40,
+          "match_type": "fuzzy",
+          "name_similarity": 0.389,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://www.youtube.com/watch?v=dsUXAEzaC3Q",
+          "url": "https://www.y9freegames.com/game/bad-ice-cream-2/",
           "source": "bing",
-          "score": -998,
+          "score": 40,
           "match_type": "fuzzy",
-          "name_similarity": 0.138,
+          "name_similarity": 0.397,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://www.youtube.com/watch?v=BtuWAoteRqg",
+          "url": "https://www.minijuegos.com/juego/bad-ice-cream-2",
           "source": "bing",
-          "score": -998,
+          "score": 32,
           "match_type": "fuzzy",
-          "name_similarity": 0.157,
+          "name_similarity": 0.389,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://www.nitrome.com/html5-games/badicecream2/",
+          "source": "bing",
+          "score": 21,
+          "match_type": "fuzzy",
+          "name_similarity": 0.36,
           "outcome": "below_fuzzy_threshold"
         }
       ],
@@ -11801,6 +11835,6 @@
       "notes": ""
     }
   },
-  "generated_at": 1794762195,
+  "generated_at": 1796580562,
   "count": 48
 }
