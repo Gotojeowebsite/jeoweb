@@ -1720,8 +1720,8 @@
       "name": "Dogeminer2",
       "type": "webgl",
       "first_queued_at": 1780855659,
-      "last_attempt_at": 1797777874,
-      "attempts": 25,
+      "last_attempt_at": 1798386740,
+      "attempts": 26,
       "reason": "16 candidates all failed",
       "candidates_tried": [
         {
@@ -1765,6 +1765,46 @@
           "shape_check": null
         },
         {
+          "url": "https://dogeminer7777.itch.io/farkle-scoring-app",
+          "source": "itch",
+          "score": 89,
+          "match_type": "exact",
+          "name_similarity": 0.067,
+          "outcome": "verify_failed",
+          "asset_count": 8,
+          "shape_check": null
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-3-tip-please",
+          "source": "itch",
+          "score": 89,
+          "match_type": "exact",
+          "name_similarity": 0.091,
+          "outcome": "verify_failed",
+          "asset_count": 12,
+          "shape_check": null
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-2-the-nyght",
+          "source": "itch",
+          "score": 89,
+          "match_type": "exact",
+          "name_similarity": 0.095,
+          "outcome": "verify_failed",
+          "asset_count": 31,
+          "shape_check": null
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-the-housekeepers-tale",
+          "source": "itch",
+          "score": 89,
+          "match_type": "exact",
+          "name_similarity": 0.056,
+          "outcome": "verify_failed",
+          "asset_count": 10,
+          "shape_check": null
+        },
+        {
           "url": "https://realben9.github.io/dm2sc/",
           "source": "duckduckgo",
           "score": 86,
@@ -1773,72 +1813,6 @@
           "outcome": "fingerprint_mismatch",
           "error": "asset overlap=1% below 10% floor",
           "asset_count": 17,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/yausername/youtubedl-android",
-          "source": "bing",
-          "score": 86,
-          "match_type": "exact",
-          "name_similarity": 0.034,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 125,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/yt-dlp/yt-dlp/issues/15012",
-          "source": "bing",
-          "score": 86,
-          "match_type": "exact",
-          "name_similarity": 0.045,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 297,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/imsyy/yt-dlp-gui",
-          "source": "bing",
-          "score": 86,
-          "match_type": "exact",
-          "name_similarity": 0.039,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 133,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/yt-project/yt",
-          "source": "bing",
-          "score": 86,
-          "match_type": "exact",
-          "name_similarity": 0.072,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 139,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/kannagi0303/yt-dlp-gui-v2",
-          "source": "bing",
-          "score": 85,
-          "match_type": "exact",
-          "name_similarity": 0.031,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 116,
-          "shape_check": null
-        },
-        {
-          "url": "https://github.com/hanxi/xiaomusic",
-          "source": "bing",
-          "score": 85,
-          "match_type": "exact",
-          "name_similarity": 0.028,
-          "outcome": "fingerprint_mismatch",
-          "error": "asset overlap=0% below 10% floor",
-          "asset_count": 136,
           "shape_check": null
         },
         {
@@ -1862,6 +1836,27 @@
           "shape_check": null
         },
         {
+          "url": "https://totallymaths.com/games/dogeminer2",
+          "source": "duckduckgo",
+          "score": 32,
+          "match_type": "exact",
+          "name_similarity": 0.164,
+          "outcome": "fingerprint_mismatch",
+          "error": "asset overlap=0% below 10% floor",
+          "asset_count": 19,
+          "shape_check": null
+        },
+        {
+          "url": "https://gbkgames.org/g/dogeminer2/",
+          "source": "duckduckgo",
+          "score": 24,
+          "match_type": "exact",
+          "name_similarity": 0.118,
+          "outcome": "verify_failed",
+          "asset_count": 179,
+          "shape_check": null
+        },
+        {
           "url": "https://dogeminer2.com/",
           "source": "duckduckgo",
           "score": 23,
@@ -1878,7 +1873,7 @@
           "match_type": "exact",
           "name_similarity": 0.082,
           "outcome": "verify_failed",
-          "asset_count": 43,
+          "asset_count": 42,
           "shape_check": null
         },
         {
@@ -1908,6 +1903,38 @@
           "outcome": "below_fuzzy_threshold"
         },
         {
+          "url": "https://dogeminer7777.itch.io/farkle-scoring-app",
+          "source": "itch",
+          "score": 89,
+          "match_type": "fuzzy",
+          "name_similarity": 0.067,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-3-tip-please",
+          "source": "itch",
+          "score": 89,
+          "match_type": "fuzzy",
+          "name_similarity": 0.091,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-2-the-nyght",
+          "source": "itch",
+          "score": 89,
+          "match_type": "fuzzy",
+          "name_similarity": 0.095,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
+          "url": "https://dogminer.itch.io/housemare-the-housekeepers-tale",
+          "source": "itch",
+          "score": 89,
+          "match_type": "fuzzy",
+          "name_similarity": 0.056,
+          "outcome": "below_fuzzy_threshold"
+        },
+        {
           "url": "https://realben9.github.io/dm2sc/",
           "source": "bing",
           "score": 86,
@@ -1916,51 +1943,19 @@
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://docs.github.com/en/copilot/reference/ai-models/model-comparison",
+          "url": "https://www.snokido.com/game/doge-miner-2-back-2-the-moon",
           "source": "bing",
-          "score": 86,
+          "score": 84,
           "match_type": "fuzzy",
-          "name_similarity": 0.065,
+          "name_similarity": 0.078,
           "outcome": "below_fuzzy_threshold"
         },
         {
-          "url": "https://docs.github.com/en/copilot/reference/ai-models/model-hosting",
+          "url": "https://doge-miner.gitlab.io/",
           "source": "bing",
-          "score": 86,
+          "score": 73,
           "match_type": "fuzzy",
-          "name_similarity": 0.056,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://github.com/getumbrel/llama-gpt",
-          "source": "bing",
-          "score": 86,
-          "match_type": "fuzzy",
-          "name_similarity": 0.039,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://blog.github.com/changelog/2026-03-17-gpt-5-4-mini-is-now-generally-available-for-github-copilot/",
-          "source": "bing",
-          "score": 86,
-          "match_type": "fuzzy",
-          "name_similarity": 0.041,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://blog.github.com/changelog/2026-01-26-gpt-5-2-codex-is-now-available-in-visual-studio-jetbrains-ides-xcode-and-eclipse/",
-          "source": "bing",
-          "score": 86,
-          "match_type": "fuzzy",
-          "name_similarity": 0.041,
-          "outcome": "below_fuzzy_threshold"
-        },
-        {
-          "url": "https://github.com/LibreChat-AI/LibreChat",
-          "source": "bing",
-          "score": 85,
-          "match_type": "fuzzy",
-          "name_similarity": 0.027,
+          "name_similarity": 0.171,
           "outcome": "below_fuzzy_threshold"
         }
       ],
@@ -11845,6 +11840,6 @@
       "notes": ""
     }
   },
-  "generated_at": 1797778831,
+  "generated_at": 1798386740,
   "count": 48
 }
